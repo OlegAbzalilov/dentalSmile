@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Онлайн-запись на приём — DentalSmile</title>
+    <meta name="description" content="Запишитесь онлайн в стоматологию DentalSmile: выберите направление лечения, врача, удобную дату и свободное время приёма.">
+
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+
+<body>
+
+    <!-- ================= ШАПКА САЙТА ================= -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">
+                <span class="logo__icon" aria-hidden="true">🦷</span>
+                <span class="logo__text">Dental<span class="logo__accent">Smile</span></span>
+            </a>
+
+            <nav class="nav" id="nav-menu" aria-label="Основная навигация">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link">Главная</a></li>
+                    <li class="nav__item"><a href="services.html" class="nav__link">Услуги и цены</a></li>
+                    <li class="nav__item"><a href="doctors.html" class="nav__link">Врачи</a></li>
+                    <li class="nav__item"><a href="works.html" class="nav__link">До / После</a></li>
+                    <li class="nav__item"><a href="about.html" class="nav__link">О клинике</a></li>
+                    <li class="nav__item"><a href="contacts.html" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__actions">
+                <a href="tel:+7 4952486611" class="header__phone">+7 (495) 248-66-11</a>
+                <a href="booking.html" class="btn btn--primary header__btn" aria-current="page">Записаться</a>
+                <button class="burger" id="burger-btn" type="button" aria-label="Открыть меню" aria-expanded="false">
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= ОСНОВНОЙ КОНТЕНТ ================= -->
+    <main class="main">
+
+        <!-- Заголовок внутренней страницы -->
+        <section class="page-header">
+            <div class="container">
+                <nav class="breadcrumbs" aria-label="Хлебные крошки">
+                    <a href="index.html" class="breadcrumbs__link">Главная</a>
+                    <span class="breadcrumbs__sep">/</span>
+                    <span class="breadcrumbs__current">Онлайн-запись</span>
+                </nav>
+                <h1 class="page-header__title">Запись на приём онлайн</h1>
+                <p class="page-header__subtitle">
+                    Выберите направление, специалиста и удобное время — администратор подтвердит бронь в течение 5 минут
+                </p>
+            </div>
+        </section>
+
+        <!-- Секция онлайн-записи -->
+        <section class="booking-page section">
+            <div class="container booking-layout">
+
+                <!-- Левая колонка: Интерактивная форма -->
+                <form class="booking-form" id="booking-form" novalidate>
+
+                    <!-- Шаг 1: Выбор направления -->
+                    <div class="form-step">
+                        <h2 class="form-step__title"><span class="form-step__num">1</span> Выберите услугу</h2>
+                        <div class="form-group">
+                            <label for="booking-service" class="form-label">Направление лечения</label>
+                            <select id="booking-service" name="service" class="form-select" required>
+                                <option value="Первичный осмотр + 3D-снимок (Бесплатно)">Первичный осмотр + 3D-снимок (Бесплатно)</option>
+                                <option value="Лечение кариеса под микроскопом">Лечение кариеса под микроскопом</option>
+                                <option value="Профгигиена AirFlow / Отбеливание">Профгигиена AirFlow / Отбеливание</option>
+                                <option value="Имплантация и хирургия">Имплантация и хирургия</option>
+                                <option value="Виниры E-max и протезирование">Виниры E-max и протезирование</option>
+                                <option value="Исправление прикуса (брекеты / элайнеры)">Исправление прикуса (брекеты / элайнеры)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Шаг 2: Выбор врача -->
+                    <div class="form-step">
+                        <h2 class="form-step__title"><span class="form-step__num">2</span> Выберите врача</h2>
+                        <div class="doctor-select-grid" role="radiogroup" aria-label="Выбор специалиста">
+                            <label class="doctor-radio">
+                                <input type="radio" name="doctor" value="sokolov" data-name="Артём Соколов (Хирург-имплантолог)" checked>
+                                <span class="doctor-radio__card">
+                                    <strong>Артём Соколов</strong>
+                                    <span>Хирург, имплантолог</span>
+                                </span>
+                            </label>
+
+                            <label class="doctor-radio">
+                                <input type="radio" name="doctor" value="morozova" data-name="Елена Морозова (Терапевт-эндодонтист)">
+                                <span class="doctor-radio__card">
+                                    <strong>Елена Морозова</strong>
+                                    <span>Терапевт, микроскопист</span>
+                                </span>
+                            </label>
+
+                            <label class="doctor-radio">
+                                <input type="radio" name="doctor" value="volkov" data-name="Дмитрий Волков (Стоматолог-ортопед)">
+                                <span class="doctor-radio__card">
+                                    <strong>Дмитрий Волков</strong>
+                                    <span>Ортопед, виниры</span>
+                                </span>
+                            </label>
+
+                            <label class="doctor-radio">
+                                <input type="radio" name="doctor" value="lebedeva" data-name="Анна Лебедева (Ортодонт, гигиенист)">
+                                <span class="doctor-radio__card">
+                                    <strong>Анна Лебедева</strong>
+                                    <span>Ортодонт, гигиена</span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+                    <!-- Шаг 3: Выбор даты и времени -->
+                    <div class="form-step">
+                        <h2 class="form-step__title"><span class="form-step__num">3</span> Выберите дату и время</h2>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="booking-date" class="form-label">Желаемая дата приёма</label>
+                                <input type="date" id="booking-date" name="date" class="form-input" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <span class="form-label">Свободные слоты времени</span>
+                            <div class="time-slots" id="time-slots" role="radiogroup" aria-label="Выбор времени приёма">
+                                <button type="button" class="time-slot time-slot--active" data-time="10:00">10:00</button>
+                                <button type="button" class="time-slot" data-time="11:30">11:30</button>
+                                <button type="button" class="time-slot" data-time="13:00">13:00</button>
+                                <button type="button" class="time-slot" data-time="15:00" disabled title="Время занято">15:00</button>
+                                <button type="button" class="time-slot" data-time="16:30">16:30</button>
+                                <button type="button" class="time-slot" data-time="18:00">18:00</button>
+                                <button type="button" class="time-slot" data-time="19:30">19:30</button>
+                            </div>
+                            <input type="hidden" id="booking-time" name="time" value="10:00">
+                        </div>
+                    </div>
+
+                    <!-- Шаг 4: Контактные данные -->
+                    <div class="form-step">
+                        <h2 class="form-step__title"><span class="form-step__num">4</span> Ваши контакты</h2>
+                        <div class="form-row form-row--two">
+                            <div class="form-group">
+                                <label for="booking-name" class="form-label">Ваше имя *</label>
+                                <input type="text" id="booking-name" name="name" class="form-input" placeholder="Например, Алексей" required>
+                                <span class="form-error" id="error-name"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="booking-phone" class="form-label">Номер телефона *</label>
+                                <input type="tel" id="booking-phone" name="phone" class="form-input" placeholder="+7 (___) ___-__-__" required>
+                                <span class="form-error" id="error-phone"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="booking-comment" class="form-label">Комментарий (необязательно)</label>
+                            <textarea id="booking-comment" name="comment" class="form-textarea" rows="3" placeholder="Укажите, если беспокоит острая боль или есть пожелания по приёму"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn--primary btn--large booking-form__submit">
+                            Подтвердить онлайн-запись
+                        </button>
+                        <p class="form-policy">
+                            Нажимая на кнопку, вы соглашаетесь с политикой обработки персональных данных.
+                        </p>
+                    </div>
+
+                </form>
+                <!-- Правая колонка: Карточка деталей записи (талон) -->
+                <aside class="booking-summary" aria-label="Детали вашей записи">
+                    <div class="summary-card">
+                        <h2 class="summary-card__title">Ваш талон на приём</h2>
+                        <ul class="summary-card__list">
+                            <li class="summary-card__item">
+                                <span class="summary-card__label">Услуга:</span>
+                                <strong class="summary-card__value" id="summary-service">Первичный осмотр + 3D-снимок (Бесплатно)</strong>
+                            </li>
+                            <li class="summary-card__item">
+                                <span class="summary-card__label">Специалист:</span>
+                                <strong class="summary-card__value" id="summary-doctor">Артём Соколов (Хирург-имплантолог)</strong>
+                            </li>
+                            <li class="summary-card__item">
+                                <span class="summary-card__label">Дата:</span>
+                                <strong class="summary-card__value" id="summary-date">Не выбрана</strong>
+                            </li>
+                            <li class="summary-card__item">
+                                <span class="summary-card__label">Время:</span>
+                                <strong class="summary-card__value" id="summary-time">10:00</strong>
+                            </li>
+                        </ul>
+                        <div class="summary-card__footer">
+                            <p class="summary-card__address">📍 г. Москва, ул. Сретенка, д. 24/2</p>
+                            <p class="summary-card__note">Оплата производится в клинике после приёма</p>
+                        </div>
+                    </div>
+                </aside>
+
+            </div>
+
+            <!-- Сообщение об успешной записи (скрыто до отправки формы) -->
+            <div class="container">
+                <div class="booking-success" id="booking-success" hidden>
+                    <div class="booking-success__icon" aria-hidden="true">✅</div>
+                    <h2 class="booking-success__title">Заявка на приём успешно оформлена!</h2>
+                    <p class="booking-success__text" id="booking-success-text">
+                        Спасибо! Мы забронировали время и отправили SMS с деталями визита.
+                    </p>
+                    <a href="index.html" class="btn btn--primary">Вернуться на главную</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= ПОДВАЛ САЙТА ================= -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="index.html" class="logo logo--footer">
+                        <span class="logo__icon" aria-hidden="true">🦷</span>
+                        <span class="logo__text">Dental<span class="logo__accent">Smile</span></span>
+                    </a>
+                    <p class="footer__desc">
+                        Частная стоматологическая клиника современного уровня. Лицензия № ЛО-77-01-019842.
+                    </p>
+                </div>
+
+                <div class="footer__col">
+                    <h3 class="footer__title">Навигация</h3>
+                    <ul class="footer__list">
+                        <li><a href="index.html" class="footer__link">Главная</a></li>
+                        <li><a href="services.html" class="footer__link">Услуги и цены</a></li>
+                        <li><a href="doctors.html" class="footer__link">Врачи клиники</a></li>
+                        <li><a href="works.html" class="footer__link">Работы «До / После»</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h3 class="footer__title">Пациентам</h3>
+                    <ul class="footer__list">
+                        <li><a href="about.html" class="footer__link">О клинике и FAQ</a></li>
+                        <li><a href="booking.html" class="footer__link">Онлайн-запись</a></li>
+                        <li><a href="contacts.html" class="footer__link">Контакты и схема проезда</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h3 class="footer__title">Контакты</h3>
+                    <ul class="footer__contacts">
+                        <li>г. Москва, ул. Сретенка, д. 24/2</li>
+                        <li>Ежедневно с 09:00 до 21:00</li>
+                        <li><a href="tel:+7 4952486611" class="footer__phone">+7 (495) 248-66-11</a></li>
+                        <li><a href="mailto:info@dentalsmile.ru" class="footer__mail">info@dentalsmile.ru</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p class="footer__copy">© <span class="js-current-year">2026</span> DentalSmile. Все права защищены.</p>
+                <p class="footer__disclaimer">Имеются противопоказания. Необходима консультация специалиста.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Общий скрипт + скрипт онлайн-записи -->
+    <script src="js/main.js"></script>
+    <script src="js/booking.js"></script>
+</body>
+
+</html>

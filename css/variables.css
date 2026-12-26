@@ -1,0 +1,87 @@
+/* =========================================================
+   Локальные шрифты (@font-face) и CSS-переменные проекта
+   ========================================================= */
+
+/* --- Golos Text (основной текст) --- */
+@font-face {
+    font-family: 'Golos Text';
+    src: url('../assets/fonts/golos-text-v7-cyrillic_latin-regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Golos Text';
+    src: url('../assets/fonts/golos-text-v7-cyrillic_latin-500.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Golos Text';
+    src: url('../assets/fonts/golos-text-v7-cyrillic_latin-600.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* --- Nunito (заголовки и логотип) --- */
+@font-face {
+    font-family: 'Nunito';
+    src: url('../assets/fonts/nunito-v32-cyrillic_latin-600.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../assets/fonts/nunito-v32-cyrillic_latin-700.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../assets/fonts/nunito-v32-cyrillic_latin-800.woff2') format('woff2');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    /* Цветовая палитра */
+    --color-bg: #ffffff;
+    --color-bg-alt: #f4f8fa;
+    --color-primary: #0d9488;
+    --color-primary-hover: #0f766e;
+    --color-accent-soft: #ccfbf1;
+    --color-text: #1e293b;
+    --color-text-muted: #64748b;
+    --color-border: #e2e8f0;
+    --color-white: #ffffff;
+    --color-danger: #dc2626;
+
+    /* Шрифты */
+    --font-main: 'Golos Text', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-heading: 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+
+    /* Скругления */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+    --radius-full: 999px;
+
+    /* Тени */
+    --shadow-sm: 0 2px 8px rgba(30, 41, 59, 0.05);
+    --shadow-md: 0 10px 30px rgba(30, 41, 59, 0.08);
+    --shadow-lg: 0 20px 40px rgba(13, 148, 136, 0.14);
+
+    /* Размеры и анимация */
+    --container-width: 1200px;
+    --header-height: 80px;
+    --transition: 0.25s ease;
+}

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Работы «До / После» — DentalSmile</title>
+    <meta name="description" content="Портфолио работ стоматологии DentalSmile: реальные фото пациентов до и после установки виниров, имплантации, отбеливания и исправления прикуса.">
+
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+
+<body>
+
+    <!-- ================= ШАПКА САЙТА ================= -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">
+                <span class="logo__icon" aria-hidden="true">🦷</span>
+                <span class="logo__text">Dental<span class="logo__accent">Smile</span></span>
+            </a>
+
+            <nav class="nav" id="nav-menu" aria-label="Основная навигация">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link">Главная</a></li>
+                    <li class="nav__item"><a href="services.html" class="nav__link">Услуги и цены</a></li>
+                    <li class="nav__item"><a href="doctors.html" class="nav__link">Врачи</a></li>
+                    <li class="nav__item"><a href="works.html" class="nav__link nav__link--active">До / После</a></li>
+                    <li class="nav__item"><a href="about.html" class="nav__link">О клинике</a></li>
+                    <li class="nav__item"><a href="contacts.html" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__actions">
+                <a href="tel:+7 4952486611" class="header__phone">+7 (495) 248-66-11</a>
+                <a href="booking.html" class="btn btn--primary header__btn">Записаться</a>
+                <button class="burger" id="burger-btn" type="button" aria-label="Открыть меню" aria-expanded="false">
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= ОСНОВНОЙ КОНТЕНТ ================= -->
+    <main class="main">
+
+        <!-- Заголовок внутренней страницы -->
+        <section class="page-header">
+            <div class="container">
+                <nav class="breadcrumbs" aria-label="Хлебные крошки">
+                    <a href="index.html" class="breadcrumbs__link">Главная</a>
+                    <span class="breadcrumbs__sep">/</span>
+                    <span class="breadcrumbs__current">До / После</span>
+                </nav>
+                <h1 class="page-header__title">Результаты лечения «До и После»</h1>
+                <p class="page-header__subtitle">
+                    Потяните ползунок влево или вправо на фотографии, чтобы сравнить исходную ситуацию и финальный результат
+                </p>
+            </div>
+        </section>
+        <!-- Сетка кейсов со слайдером сравнения -->
+        <section class="works-page section">
+            <div class="container">
+                <div class="works-grid">
+
+                    <!-- Кейс 1: Виниры E-max -->
+                    <article class="case-card">
+                        <div class="compare-slider js-compare-slider">
+                            <!-- Нижний слой: Фото ПОСЛЕ -->
+                            <img src="assets/images/work-1-after.jpg" alt="Улыбка после установки виниров E-max" class="compare-slider__img compare-slider__img--after">
+
+                            <!-- Верхний слой: Фото ДО (обрезается по ширине ползунком) -->
+                            <div class="compare-slider__before-wrap js-compare-before">
+                                <img src="assets/images/work-1-before.jpg" alt="Улыбка до установки виниров" class="compare-slider__img compare-slider__img--before">
+                            </div>
+
+                            <!-- Подписи углов -->
+                            <span class="compare-slider__label compare-slider__label--before">До</span>
+                            <span class="compare-slider__label compare-slider__label--after">После</span>
+
+                            <!-- Ползунок -->
+                            <input type="range" min="0" max="100" value="50" class="compare-slider__range js-compare-range" aria-label="Сравнить фото до и после">
+                            <div class="compare-slider__divider js-compare-divider" aria-hidden="true">
+                                <span class="compare-slider__handle">↔</span>
+                            </div>
+                        </div>
+
+                        <div class="case-card__body">
+                            <div class="case-card__top">
+                                <span class="badge">Эстетика и виниры</span>
+                                <span class="case-card__term">Срок: 14 дней</span>
+                            </div>
+                            <h2 class="case-card__title">Реставрация зоны улыбки: 10 керамических виниров E-max</h2>
+                            <p class="case-card__desc">
+                                Пациент обратился с жалобами на сколы режущего края, потемнение старых пломб и стираемость эмали. Провели цифровое моделирование улыбки и установили ультратонкие керамические виниры.
+                            </p>
+                            <div class="case-card__footer">
+                                <span class="case-card__doctor">Врач: <strong>Дмитрий Волков</strong></span>
+                                <a href="booking.html?doctor=volkov" class="btn btn--outline btn--small">Хочу так же</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Кейс 2: Отбеливание Zoom&nbsp;4 -->
+                    <article class="case-card">
+                        <div class="compare-slider js-compare-slider">
+                            <img src="assets/images/work-2-after.jpg" alt="Зубы после отбеливания Zoom&nbsp;4" class="compare-slider__img compare-slider__img--after">
+
+                            <div class="compare-slider__before-wrap js-compare-before">
+                                <img src="assets/images/work-2-before.jpg" alt="Зубы до отбеливания" class="compare-slider__img compare-slider__img--before">
+                            </div>
+
+                            <span class="compare-slider__label compare-slider__label--before">До</span>
+                            <span class="compare-slider__label compare-slider__label--after">После</span>
+
+                            <input type="range" min="0" max="100" value="50" class="compare-slider__range js-compare-range" aria-label="Сравнить фото до и после">
+                            <div class="compare-slider__divider js-compare-divider" aria-hidden="true">
+                                <span class="compare-slider__handle">↔</span>
+                            </div>
+                        </div>
+
+                        <div class="case-card__body">
+                            <div class="case-card__top">
+                                <span class="badge">Гигиена и отбеливание</span>
+                                <span class="case-card__term">Срок: 1 визит (90 мин)</span>
+                            </div>
+                            <h2 class="case-card__title">Комплексная профгигиена AirFlow и отбеливание Zoom&nbsp;4</h2>
+                            <p class="case-card__desc">
+                                Удалили пигментированный налёт от кофе и провели бережное фотоотбеливание с реминерализацией. Оттенок эмали стал светлее на 7 тонов без повышения чувствительности.
+                            </p>
+                            <div class="case-card__footer">
+                                <span class="case-card__doctor">Врач: <strong>Анна Лебедева</strong></span>
+                                <a href="booking.html?doctor=lebedeva" class="btn btn--outline btn--small">Хочу так же</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+        <!-- Блок призыва к действию -->
+        <section class="cta-banner section section--alt">
+            <div class="container">
+                <div class="cta-banner__box">
+                    <div class="cta-banner__content">
+                        <h2 class="cta-banner__title">Хотите увидеть прогноз вашей будущей улыбки?</h2>
+                        <p class="cta-banner__text">
+                            На первичной консультации проведём 3D-сканирование и покажем цифровой макет результата ещё до начала лечения.
+                        </p>
+                    </div>
+                    <a href="booking.html" class="btn btn--white btn--large">Записаться на 3D-диагностику</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= ПОДВАЛ САЙТА ================= -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="index.html" class="logo logo--footer">
+                        <span class="logo__icon" aria-hidden="true">🦷</span>
+                        <span class="logo__text">Dental<span class="logo__accent">Smile</span></span>
+                    </a>
+                    <p class="footer__desc">
+                        Частная стоматологическая клиника современного уровня. Лицензия № ЛО-77-01-019842.
+                    </p>
+                </div>
+
+                <div class="footer__col">
+                    <h3 class="footer__title">Навигация</h3>
+                    <ul class="footer__list">
+                        <li><a href="index.html" class="footer__link">Главная</a></li>
+                        <li><a href="services.html" class="footer__link">Услуги и цены</a></li>
+                        <li><a href="doctors.html" class="footer__link">Врачи клиники</a></li>
+                        <li><a href="works.html" class="footer__link">Работы «До / После»</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h3 class="footer__title">Пациентам</h3>
+                    <ul class="footer__list">
+                        <li><a href="about.html" class="footer__link">О клинике и FAQ</a></li>
+                        <li><a href="booking.html" class="footer__link">Онлайн-запись</a></li>
+                        <li><a href="contacts.html" class="footer__link">Контакты и схема проезда</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h3 class="footer__title">Контакты</h3>
+                    <ul class="footer__contacts">
+                        <li>г. Москва, ул. Сретенка, д. 24/2</li>
+                        <li>Ежедневно с 09:00 до 21:00</li>
+                        <li><a href="tel:+7 4952486611" class="footer__phone">+7 (495) 248-66-11</a></li>
+                        <li><a href="mailto:info@dentalsmile.ru" class="footer__mail">info@dentalsmile.ru</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p class="footer__copy">© <span class="js-current-year">2026</span> DentalSmile. Все права защищены.</p>
+                <p class="footer__disclaimer">Имеются противопоказания. Необходима консультация специалиста.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Общий скрипт + скрипт слайдера сравнения -->
+    <script src="js/main.js"></script>
+    <script src="js/compare-slider.js"></script>
+</body>
+
+</html>

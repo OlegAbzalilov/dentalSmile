@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги и цены — DentalSmile</title>
+    <meta name="description" content="Прозрачный прайс-лист стоматологии DentalSmile: лечение кариеса, профгигиена AirFlow, имплантация, виниры и исправление прикуса.">
+
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+
+<body>
+
+    <!-- ================= ШАПКА САЙТА ================= -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">
+                <span class="logo__icon" aria-hidden="true">🦷</span>
+                <span class="logo__text">Dental<span class="logo__accent">Smile</span></span>
+            </a>
+
+            <nav class="nav" id="nav-menu" aria-label="Основная навигация">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link">Главная</a></li>
+                    <li class="nav__item"><a href="services.html" class="nav__link nav__link--active">Услуги и цены</a></li>
+                    <li class="nav__item"><a href="doctors.html" class="nav__link">Врачи</a></li>
+                    <li class="nav__item"><a href="works.html" class="nav__link">До / После</a></li>
+                    <li class="nav__item"><a href="about.html" class="nav__link">О клинике</a></li>
+                    <li class="nav__item"><a href="contacts.html" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__actions">
+                <a href="tel:+7 4952486611" class="header__phone">+7 (495) 248-66-11</a>
+                <a href="booking.html" class="btn btn--primary header__btn">Записаться</a>
+                <button class="burger" id="burger-btn" type="button" aria-label="Открыть меню" aria-expanded="false">
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= ОСНОВНОЙ КОНТЕНТ ================= -->
+    <main class="main">
+
+        <!-- Заголовок внутренней страницы -->
+        <section class="page-header">
+            <div class="container">
+                <nav class="breadcrumbs" aria-label="Хлебные крошки">
+                    <a href="index.html" class="breadcrumbs__link">Главная</a>
+                    <span class="breadcrumbs__sep">/</span>
+                    <span class="breadcrumbs__current">Услуги и цены</span>
+                </nav>
+                <h1 class="page-header__title">Услуги и прозрачные цены</h1>
+                <p class="page-header__subtitle">
+                    Стоимость фиксируется в плане лечения до начала процедур и не меняется в процессе
+                </p>
+            </div>
+        </section>
+
+        <!-- Секция с табами прайс-листа -->
+        <section class="services-page section">
+            <div class="container">
+
+                <!-- Кнопки переключения табов (связаны через data-tab с панелями ниже) -->
+                <div class="tabs" role="tablist" aria-label="Категории стоматологических услуг">
+                    <button class="tabs__btn tabs__btn--active" type="button" role="tab" aria-selected="true" data-tab="therapy">
+                        Терапия и диагностика
+                    </button>
+                    <button class="tabs__btn" type="button" role="tab" aria-selected="false" data-tab="hygiene">
+                        Гигиена и отбеливание
+                    </button>
+                    <button class="tabs__btn" type="button" role="tab" aria-selected="false" data-tab="implants">
+                        Имплантация и виниры
+                    </button>
+                    <button class="tabs__btn" type="button" role="tab" aria-selected="false" data-tab="ortho">
+                        Ортодонтия (Прикус)
+                    </button>
+                </div>
+                <!-- Панели с контентом табов -->
+                <div class="tabs-content">
+
+                    <!-- 1. Терапия и диагностика (активна по умолчанию) -->
+                    <div class="tabs__panel tabs__panel--active" id="tab-therapy" role="tabpanel">
+                        <div class="price-list">
+                            <div class="price-item">
+                                <div class="price-item__info">
+                                    <h2 class="price-item__title">Первичный осмотр врача + 3D-КТ снимок</h2>
+                                    <p class="price-item__desc">Комплексная диагностика, фотопротокол и составление подробного плана лечения</p>
+                                </div>
+                                <div class="price-item__action">
+                                    <span class="price-item__cost price-item__cost--free">Бесплатно*</span>
+                                    <a href="booking.html" class="btn btn--outline btn--small">Записаться</a>
+                                </div>
+                            </div>
+
+                            <div class="price-item">
+                                <div class="price-item__info">
+                                    <h2 class="price-item__title">Лечение поверхностного и среднего кариеса</h2>
+                                    <p class="price-item__desc">Анестезия, бережная обработка и эстетическая пломба Estelite Asteria (Япония)</p>
+                                </div>
+                                <div class="price-item__action">
+                                    <span class="price-item__cost">4 500 ₽</span>
+                                    <a href="booking.html" class="btn btn--outline btn--small">Записаться</a>
+                                </div>
+                            </div>
+
+                            <div class="price-item">
+                                <div class="price-item__info">
+                                    <h2 class="price-item__title">Лечение глубокого кариеса под микроскопом</h2>
+                                    <p class="price-item__desc">Работа с 25-кратным увеличением Carl Zeiss с максимальным сохранением здоровых тканей</p>
+                                </div>
+                                <div class="price-item__action">
+                                    <span class="price-item__cost">6 800 ₽</span>
+                                    <a href="booking.html" class="btn btn--outline btn--small">Записаться</a>
+                                </div>
+                            </div>
+
+                            <div class="price-item">
+                                <div class="price-item__info">
+                                    <h2 class="price-item__title">Эндодонтическое лечение каналов (1 канал)</h2>
+                                    <p class="price-item__desc">Механическая и медикаментозная обработка, пломбирование горячей гуттаперчей</p>
+                                </div>
+                                <div class="price-item__action">
+                                    <span class="price-item__cost">5 200 ₽</span>
+                                    <a href="booking.html" class="btn btn--outline btn--small">Записаться</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2. Гигиена и отбеливание -->
+                    <div class="tabs__panel" id="tab-hygiene" role="tabpanel" hidden>
+                        <div class="price-list">
+                            <div class="price-item">
+                                <div class="price-item__info">
+                                    <h2 class="price-item__title">Комплексная профгигиена (Ультразвук + AirFlow)</h2>
+                                    <p class="price-item__desc">Снятие зубного камня, мягкого налёта, полировка пастой и укрепление эмали</p>
+                                </div>
+                                <div class="price-item__action">
+                                    <span class="price-item__cost">4 900 ₽</span>
+                                    <a href="booking.html" class="btn btn--outline btn--small">Записаться</a>
+                                </div>
+                            </div>
+
+                            <div class="price-item">
+                                <div class="price-item__info">
+                                    <h2 class="price-item__title">Глубокое фторирование и реминерализация эмали</h2>
+                                    <p class="price-item__desc">Снижение чувствительности зубов и защита от кариеса на 6 месяцев</p>
+                                </div>
+                                <div class="price-item__action">
+                                    <span class="price-item__cost">1 800 ₽</span>
+                                    <a href="booking.html" class="btn btn--outline btn--small">Записаться</a>
+                                </div>
+                            </div>
+
+                            <div class="price-item">
+                                <div class="price-item__info">
+                                    <h2 class="price-item__title">Фотоотбеливание Zoom&nbsp;4 (обе челюсти)</h2>
+                                    <p class="price-item__desc">Безопасное осветление эмали до 8 тонов за 1 визит с гелем для защиты от чувствительности</p>
+                                </div>
+                                <div class="price-item__action">
+                                    <span class="price-item__cost">24 000 ₽</span>
+                                    <a href="booking.html" class="btn btn--outline btn--small">Записаться</a>
+                                </div>
+                            </div>
+
+                            <div class="price-item">
+                                <div class="price-item__info">
+                                    <h2 class="price-item__title">Внутриканальное отбеливание (1 зуб)</h2>
+                                    <p class="price-item__desc">Восстановление естественного цвета потемневшего депульпированного зуба</p>
+                                </div>
+                                <div class="price-item__action">
+                                    <span class="price-item__cost">3 500 ₽</span>
+                                    <a href="booking.html" class="btn btn--outline btn--small">Записаться</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- 3. Имплантация и виниры -->
+                    <div class="tabs__panel" id="tab-implants" role="tabpanel" hidden>
+                        <div class="price-list">
+                            <div class="price-item">
+                                <div class="price-item__info">
+                                    <h2 class="price-item__title">Имплант Osstem (Южная Корея) «под ключ»</h2>
+                                    <p class="price-item__desc">Установка имплантата, формирователь десны, абатмент и коронка из диоксида циркония</p>
+                                </div>
+                                <div class="price-item__action">
+                                    <span class="price-item__cost">32 000 ₽</span>
+                                    <a href="booking.html" class="btn btn--outline btn--small">Записаться</a>
+                                </div>
+                            </div>
+
+                            <div class="price-item">
+                                <div class="price-item__info">
+                                    <h2 class="price-item__title">Имплант Straumann (Швейцария) «под ключ»</h2>
+                                    <p class="price-item__desc">Премиальная система с ускоренной приживаемостью (от 3 недель) и пожизненной гарантией</p>
+                                </div>
+                                <div class="price-item__action">
+                                    <span class="price-item__cost">58 000 ₽</span>
+                                    <a href="booking.html" class="btn btn--outline btn--small">Записаться</a>
+                                </div>
+                            </div>
+
+                            <div class="price-item">
+                                <div class="price-item__info">
+                                    <h2 class="price-item__title">Безметалловая коронка из диоксида циркония</h2>
+                                    <p class="price-item__desc">Высокая прочность и естественная прозрачность, изготовление по 3D-скану</p>
+                                </div>
+                                <div class="price-item__action">
+                                    <span class="price-item__cost">21 000 ₽</span>
+                                    <a href="booking.html" class="btn btn--outline btn--small">Записаться</a>
+                                </div>
+                            </div>
+
+                            <div class="price-item">
+                                <div class="price-item__info">
+                                    <h2 class="price-item__title">Керамический винир E-max (1 единица)</h2>
+                                    <p class="price-item__desc">Ультратонкая накладка для идеальной формы и оттенка улыбки с минимальной обточкой</p>
+                                </div>
+                                <div class="price-item__action">
+                                    <span class="price-item__cost">28 500 ₽</span>
+                                    <a href="booking.html" class="btn btn--outline btn--small">Записаться</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4. Ортодонтия (Прикус) -->
+                    <div class="tabs__panel" id="tab-ortho" role="tabpanel" hidden>
+                        <div class="price-list">
+                            <div class="price-item">
+                                <div class="price-item__info">
+                                    <h2 class="price-item__title">Консультация ортодонта + 3D-сканирование челюстей</h2>
+                                    <p class="price-item__desc">Цифровой прогноз вашей будущей улыбки и подбор оптимальной системы коррекции</p>
+                                </div>
+                                <div class="price-item__action">
+                                    <span class="price-item__cost">1 500 ₽</span>
+                                    <a href="booking.html" class="btn btn--outline btn--small">Записаться</a>
+                                </div>
+                            </div>
+
+                            <div class="price-item">
+                                <div class="price-item__info">
+                                    <h2 class="price-item__title">Металлическая самолигирующая брекет-система (1 челюсть)</h2>
+                                    <p class="price-item__desc">Надёжная система Damon Q для быстрого и предсказуемого исправления прикуса</p>
+                                </div>
+                                <div class="price-item__action">
+                                    <span class="price-item__cost">38 000 ₽</span>
+                                    <a href="booking.html" class="btn btn--outline btn--small">Записаться</a>
+                                </div>
+                            </div>
+
+                            <div class="price-item">
+                                <div class="price-item__info">
+                                    <h2 class="price-item__title">Керамическая эстетическая брекет-система (1 челюсть)</h2>
+                                    <p class="price-item__desc">Полупрозрачные замки под цвет натуральной эмали, практически незаметные при общении</p>
+                                </div>
+                                <div class="price-item__action">
+                                    <span class="price-item__cost">52 000 ₽</span>
+                                    <a href="booking.html" class="btn btn--outline btn--small">Записаться</a>
+                                </div>
+                            </div>
+
+                            <div class="price-item">
+                                <div class="price-item__info">
+                                    <h2 class="price-item__title">Лечение на прозрачных элайнерах (полный курс)</h2>
+                                    <p class="price-item__desc">Индивидуальный набор съёмных капп на весь срок коррекции без ограничений в еде</p>
+                                </div>
+                                <div class="price-item__action">
+                                    <span class="price-item__cost">от 140 000 ₽</span>
+                                    <a href="booking.html" class="btn btn--outline btn--small">Записаться</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div><!-- /.tabs-content -->
+
+                <p class="price-note">
+                    * Первичный осмотр и 3D-снимок проводятся бесплатно при условии дальнейшего лечения в клинике DentalSmile.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Блок про рассрочку и налоговый вычет -->
+        <section class="cta-banner section section--alt">
+            <div class="container">
+                <div class="cta-banner__box">
+                    <div class="cta-banner__content">
+                        <h2 class="cta-banner__title">Лечение в рассрочку 0% и возврат налога 13%</h2>
+                        <p class="cta-banner__text">
+                            Оформляем беспроцентную рассрочку до 12 месяцев без первого взноса и готовим пакет документов для налогового вычета.
+                        </p>
+                    </div>
+                    <a href="booking.html" class="btn btn--white btn--large">Рассчитать план лечения</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= ПОДВАЛ САЙТА ================= -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="index.html" class="logo logo--footer">
+                        <span class="logo__icon" aria-hidden="true">🦷</span>
+                        <span class="logo__text">Dental<span class="logo__accent">Smile</span></span>
+                    </a>
+                    <p class="footer__desc">
+                        Частная стоматологическая клиника современного уровня. Лицензия № ЛО-77-01-019842.
+                    </p>
+                </div>
+
+                <div class="footer__col">
+                    <h3 class="footer__title">Навигация</h3>
+                    <ul class="footer__list">
+                        <li><a href="index.html" class="footer__link">Главная</a></li>
+                        <li><a href="services.html" class="footer__link">Услуги и цены</a></li>
+                        <li><a href="doctors.html" class="footer__link">Врачи клиники</a></li>
+                        <li><a href="works.html" class="footer__link">Работы «До / После»</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h3 class="footer__title">Пациентам</h3>
+                    <ul class="footer__list">
+                        <li><a href="about.html" class="footer__link">О клинике и FAQ</a></li>
+                        <li><a href="booking.html" class="footer__link">Онлайн-запись</a></li>
+                        <li><a href="contacts.html" class="footer__link">Контакты и схема проезда</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h3 class="footer__title">Контакты</h3>
+                    <ul class="footer__contacts">
+                        <li>г. Москва, ул. Сретенка, д. 24/2</li>
+                        <li>Ежедневно с 09:00 до 21:00</li>
+                        <li><a href="tel:+7 4952486611" class="footer__phone">+7 (495) 248-66-11</a></li>
+                        <li><a href="mailto:info@dentalsmile.ru" class="footer__mail">info@dentalsmile.ru</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p class="footer__copy">© <span class="js-current-year">2026</span> DentalSmile. Все права защищены.</p>
+                <p class="footer__disclaimer">Имеются противопоказания. Необходима консультация специалиста.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Общий скрипт + скрипт табов -->
+    <script src="js/main.js"></script>
+    <script src="js/tabs.js"></script>
+</body>
+
+</html>

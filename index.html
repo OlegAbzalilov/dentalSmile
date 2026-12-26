@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DentalSmile — Современная стоматология без боли</title>
+    <meta name="description" content="Частная стоматологическая клиника DentalSmile. Лечение под микроскопом, имплантация, виниры, исправление прикуса и профгигиена.">
+
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+
+<body>
+
+    <!-- ================= ШАПКА САЙТА ================= -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">
+                <span class="logo__icon" aria-hidden="true">🦷</span>
+                <span class="logo__text">Dental<span class="logo__accent">Smile</span></span>
+            </a>
+
+            <nav class="nav" id="nav-menu" aria-label="Основная навигация">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link nav__link--active">Главная</a></li>
+                    <li class="nav__item"><a href="services.html" class="nav__link">Услуги и цены</a></li>
+                    <li class="nav__item"><a href="doctors.html" class="nav__link">Врачи</a></li>
+                    <li class="nav__item"><a href="works.html" class="nav__link">До / После</a></li>
+                    <li class="nav__item"><a href="about.html" class="nav__link">О клинике</a></li>
+                    <li class="nav__item"><a href="contacts.html" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__actions">
+                <a href="tel:+7 4952486611" class="header__phone">+7 (495) 248-66-11</a>
+                <a href="booking.html" class="btn btn--primary header__btn">Записаться</a>
+                <button class="burger" id="burger-btn" type="button" aria-label="Открыть меню" aria-expanded="false">
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= ОСНОВНОЙ КОНТЕНТ ================= -->
+    <main class="main">
+
+        <!-- 1. Главный экран (Hero) -->
+        <section class="hero">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <span class="badge">Первичный осмотр + 3D-снимок бесплатно</span>
+                    <h1 class="hero__title">Бережная стоматология без боли и страха для всей семьи</h1>
+                    <p class="hero__subtitle">
+                        Лечим зубы под дентальным микроскопом, восстанавливаем улыбку винирами и имплантами с пожизненной гарантией на материалы.
+                    </p>
+                    <div class="hero__buttons">
+                        <a href="booking.html" class="btn btn--primary btn--large">Записаться на приём</a>
+                        <a href="services.html" class="btn btn--secondary btn--large">Узнать цены</a>
+                    </div>
+                    <div class="hero__trust">
+                        <div class="hero__trust-item">
+                            <strong>4.9 ★</strong>
+                            <span>Рейтинг на ПроДокторов</span>
+                        </div>
+                        <div class="hero__trust-item">
+                            <strong>0%</strong>
+                            <span>Рассрочка без переплат</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero__media">
+                    <div class="hero__image-wrapper">
+                        <img src="assets/images/hero-clinic.jpg" alt="Светлый кабинет и врач клиники DentalSmile" class="hero__image">
+                    </div>
+                    <div class="hero__floating-card">
+                        <p class="hero__card-title">Без скрытых доплат</p>
+                        <p class="hero__card-text">Фиксируем полную стоимость лечения в договоре до начала процедур</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Преимущества в цифрах -->
+        <section class="features section">
+            <div class="container">
+                <ul class="features__grid">
+                    <li class="feature-card">
+                        <span class="feature-card__number">12 лет</span>
+                        <h2 class="feature-card__title">Опыт работы</h2>
+                        <p class="feature-card__text">Помогаем пациентам сохранять здоровье зубов с 2014 года</p>
+                    </li>
+                    <li class="feature-card">
+                        <span class="feature-card__number">8 500+</span>
+                        <h2 class="feature-card__title">Здоровых улыбок</h2>
+                        <p class="feature-card__text">Более 80% новых пациентов приходят по рекомендациям</p>
+                    </li>
+                    <li class="feature-card">
+                        <span class="feature-card__number">3 года</span>
+                        <h2 class="feature-card__title">Гарантия на пломбы</h2>
+                        <p class="feature-card__text">Используем сертифицированные японские и немецкие материалы</p>
+                    </li>
+                    <li class="feature-card">
+                        <span class="feature-card__number">25×</span>
+                        <h2 class="feature-card__title">Лечение с оптикой</h2>
+                        <p class="feature-card__text">Микроскоп Carl Zeiss позволяет спасать даже сложные зубы</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 3. Основные направления услуг -->
+        <section class="services-preview section section--alt">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <h2 class="section-title">Направления лечения</h2>
+                        <p class="section-subtitle">Полный спектр стоматологической помощи в одной клинике</p>
+                    </div>
+                    <a href="services.html" class="btn btn--outline">Весь прайс-лист →</a>
+                </div>
+
+                <div class="services-preview__grid">
+                    <article class="service-card">
+                        <div class="service-card__icon" aria-hidden="true">🔬</div>
+                        <h3 class="service-card__title">Терапия и лечение каналов</h3>
+                        <p class="service-card__text">Лечение кариеса и пульпита под микроскопом с компьютерной анестезией без боли.</p>
+                        <div class="service-card__footer">
+                            <span class="service-card__price">от 4 500 ₽</span>
+                            <a href="services.html" class="service-card__link">Подробнее</a>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card__icon" aria-hidden="true">✨</div>
+                        <h3 class="service-card__title">Гигиена и отбеливание</h3>
+                        <p class="service-card__text">Бережная чистка AirFlow, снятие зубного камня и безопасное осветление эмали Zoom&nbsp;4.</p>
+                        <div class="service-card__footer">
+                            <span class="service-card__price">от 4 900 ₽</span>
+                            <a href="services.html" class="service-card__link">Подробнее</a>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card__icon" aria-hidden="true">🛡️</div>
+                        <h3 class="service-card__title">Имплантация и виниры</h3>
+                        <p class="service-card__text">Восстановление утраченных зубов имплантами Osstem и Straumann, керамические виниры E-max.</p>
+                        <div class="service-card__footer">
+                            <span class="service-card__price">от 21 000 ₽</span>
+                            <a href="services.html" class="service-card__link">Подробнее</a>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card__icon" aria-hidden="true">😁</div>
+                        <h3 class="service-card__title">Исправление прикуса</h3>
+                        <p class="service-card__text">Незаметные прозрачные элайнеры и современные брекет-системы для детей и взрослых.</p>
+                        <div class="service-card__footer">
+                            <span class="service-card__price">от 38 000 ₽</span>
+                            <a href="services.html" class="service-card__link">Подробнее</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Кратко о клинике и подходе -->
+        <section class="about-preview section">
+            <div class="container about-preview__container">
+                <div class="about-preview__media">
+                    <img src="assets/images/equipment.jpg" alt="Современный томограф и кресло в DentalSmile" class="about-preview__image">
+                </div>
+                <div class="about-preview__content">
+                    <span class="badge">О клинике DentalSmile</span>
+                    <h2 class="section-title">Цифровая точность и забота о вашем комфорте</h2>
+                    <p class="about-preview__text">
+                        Мы создали пространство, в котором визит к стоматологу напоминает посещение спа-центра, а не больницы. Никаких резких запахов, очередей и стресса.
+                    </p>
+                    <ul class="checklist">
+                        <li class="checklist__item">Собственный 3D-томограф — точный диагноз за 5 минут</li>
+                        <li class="checklist__item">Антистресс-лечение во сне (седация) для тревожных пациентов</li>
+                        <li class="checklist__item">Строгий 5-этапный контроль стерилизации инструментов</li>
+                    </ul>
+                    <a href="about.html" class="btn btn--secondary">Подробнее о клинике</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Анонс результатов До / После -->
+        <section class="works-preview section section--alt">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <h2 class="section-title">Реальные результаты наших пациентов</h2>
+                        <p class="section-subtitle">Посмотрите, как меняется улыбка после комплексного лечения и реставрации</p>
+                    </div>
+                    <a href="works.html" class="btn btn--outline">Смотреть все работы →</a>
+                </div>
+
+                <div class="works-preview__grid">
+                    <article class="work-card">
+                        <div class="work-card__images">
+                            <img src="assets/images/work-1-after.jpg" alt="Улыбка пациента после установки виниров E-max" class="work-card__image">
+                            <span class="work-card__tag">Эстетика</span>
+                        </div>
+                        <div class="work-card__body">
+                            <h3 class="work-card__title">Установка 10 керамических виниров E-max</h3>
+                            <p class="work-card__meta">Врач: Дмитрий Волков • Срок: 2 недели</p>
+                        </div>
+                    </article>
+
+                    <article class="work-card">
+                        <div class="work-card__images">
+                            <img src="assets/images/work-2-after.jpg" alt="Результат отбеливания Zoom&nbsp;4" class="work-card__image">
+                            <span class="work-card__tag">Гигиена</span>
+                        </div>
+                        <div class="work-card__body">
+                            <h3 class="work-card__title">Комплексная чистка AirFlow + отбеливание Zoom&nbsp;4</h3>
+                            <p class="work-card__meta">Врач: Анна Лебедева • Срок: 1 визит</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Блок призыва к действию (CTA) -->
+        <section class="cta-banner section">
+            <div class="container">
+                <div class="cta-banner__box">
+                    <div class="cta-banner__content">
+                        <h2 class="cta-banner__title">Запишитесь на бесплатную консультацию и 3D-снимок</h2>
+                        <p class="cta-banner__text">
+                            Врач проведёт осмотр, составит подробный план лечения с точными ценами и ответит на все вопросы.
+                        </p>
+                    </div>
+                    <a href="booking.html" class="btn btn--white btn--large">Выбрать врача и время</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= ПОДВАЛ САЙТА ================= -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="index.html" class="logo logo--footer">
+                        <span class="logo__icon" aria-hidden="true">🦷</span>
+                        <span class="logo__text">Dental<span class="logo__accent">Smile</span></span>
+                    </a>
+                    <p class="footer__desc">
+                        Частная стоматологическая клиника современного уровня. Лицензия № ЛО-77-01-019842.
+                    </p>
+                </div>
+
+                <div class="footer__col">
+                    <h3 class="footer__title">Навигация</h3>
+                    <ul class="footer__list">
+                        <li><a href="index.html" class="footer__link">Главная</a></li>
+                        <li><a href="services.html" class="footer__link">Услуги и цены</a></li>
+                        <li><a href="doctors.html" class="footer__link">Врачи клиники</a></li>
+                        <li><a href="works.html" class="footer__link">Работы «До / После»</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h3 class="footer__title">Пациентам</h3>
+                    <ul class="footer__list">
+                        <li><a href="about.html" class="footer__link">О клинике и FAQ</a></li>
+                        <li><a href="booking.html" class="footer__link">Онлайн-запись</a></li>
+                        <li><a href="contacts.html" class="footer__link">Контакты и схема проезда</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h3 class="footer__title">Контакты</h3>
+                    <ul class="footer__contacts">
+                        <li>г. Москва, ул. Сретенка, д. 24/2</li>
+                        <li>Ежедневно с 09:00 до 21:00</li>
+                        <li><a href="tel:+7 4952486611" class="footer__phone">+7 (495) 248-66-11</a></li>
+                        <li><a href="mailto:info@dentalsmile.ru" class="footer__mail">info@dentalsmile.ru</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p class="footer__copy">© <span class="js-current-year">2026</span> DentalSmile. Все права защищены.</p>
+                <p class="footer__disclaimer">Имеются противопоказания. Необходима консультация специалиста.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Подключение общего скрипта -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
