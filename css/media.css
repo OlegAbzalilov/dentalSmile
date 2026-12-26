@@ -543,10 +543,15 @@
     }
 
     .hero {
-        padding: 28px 0 32px;
+        padding: 24px 0 12px;
     }
 
     .section-header {
         margin-bottom: 24px;
+    }
+
+    .features.section {
+        padding-top: 16px;
+        padding-bottom: 32px;
     }
 }
